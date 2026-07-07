@@ -31,4 +31,4 @@ If you are building something AI-first and want someone who understands both the
 
 **Work with me**
 
-Building AI-first and want a marketer who can also ship the thing? Reach me at **admin@99jersey.com**.
+Building AI-first and want a marketer who can also ship the thing? Reach me at **support@tigerbrandsglobal.com**.
